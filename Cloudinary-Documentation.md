@@ -8,6 +8,7 @@ If you want to add a new user/email access go to [Settings - User Management - C
 
 ## Choosing Which Photos Display on The Gallery
 To choose which photos are displayed in the gallery start by going to Programmable Media -> Media Library -> Click the top left of as many photos as you like. You can also click this link: [Cloudinary Management Console - Media Library](https://console.cloudinary.com/console/c-425d9f37afc346efad3957d65a5c01/media_library/search?q=)
+
 ![Website Logo](https://github.com/ali-alhusseini/woodland-conservation/blob/main/assets/clouddocumentation/Picture1.jpg)
 ![Website Logo](https://github.com/ali-alhusseini/woodland-conservation/blob/main/assets/clouddocumentation/Picture2.jpg)
 ![Website Logo](https://github.com/ali-alhusseini/woodland-conservation/blob/main/assets/clouddocumentation/Picture3.jpg)

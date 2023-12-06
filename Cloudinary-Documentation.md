@@ -2,8 +2,8 @@
 
 ## Logging in
 Here is the login to the photo cloud: <br/><br/>
-Username: woodlandconservation3@gmail.com <br/>
-Password: Yellowbirch123 <br/><br/>
+Username: Contact Terry <br/>
+Password: Contact Terry <br/><br/>
 If you want to add a new user/email access go to [Settings - User Management - Cloudinary](https://console.cloudinary.com/settings/c-425d9f37afc346efad3957d65a5c01/user-management). Feel free to delete John Wanamaker and Ali Alhussein email/access.
 
 ## Choosing Which Photos Display on The Gallery

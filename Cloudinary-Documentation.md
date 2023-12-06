@@ -16,6 +16,7 @@ Secondly, all you will need to do is click the tag icon -> type “rvd” as an 
 
 ## Removing Photos From the Gallery
 To remove photos from the gallery simply select as many as you want -> Go to tags -> Remove tags.
+
 ![Website Logo](https://github.com/ali-alhusseini/woodland-conservation/blob/main/assets/clouddocumentation/Picture4.jpg)
 
 

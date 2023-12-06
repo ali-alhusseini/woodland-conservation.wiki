@@ -12,6 +12,7 @@ To choose which photos are displayed in the gallery start by going to Programmab
 ![Website Logo](https://github.com/ali-alhusseini/woodland-conservation/blob/main/assets/clouddocumentation/Picture1.jpg)
 ![Website Logo](https://github.com/ali-alhusseini/woodland-conservation/blob/main/assets/clouddocumentation/Picture2.jpg)
 ![Website Logo](https://github.com/ali-alhusseini/woodland-conservation/blob/main/assets/clouddocumentation/Picture3.jpg)
+
 Secondly, all you will need to do is click the tag icon -> type “rvd” as an abbreviation for reviewed and the photo will be added to the gallery.
 
 ## Removing Photos From the Gallery

@@ -9,3 +9,7 @@ natural beauty of the the French Village Forest.
 
 ### Location 
 `French Village, Nova Scotia, Canada`
+
+### License  
+MIT License 
+[Read more](https://github.com/ali-alhusseini/woodland-conservation/blob/bc286316f26e0f2eed65488ab6440b9d82c2b29f/LICENSE)
